@@ -1,0 +1,85 @@
+{
+  "instrument_id": "CRO-RI-001",
+  "title": "MGS Research Integrity Qualification Instrument",
+  "version": "0.1",
+  "standing": "candidate",
+  "empirical_validation": "HLD",
+  "native_admission": "DNR",
+  "research_question": "Can independent qualification across Source, System and Encounter identify integrity deficiencies undetected by conventional operational maturity assessments?",
+  "outcomes": {
+    "ACT": "Applicable predicates satisfied for bounded action",
+    "HLD": "Resolution deferred pending evidence or conditions",
+    "DNR": "Required resolution not established"
+  },
+  "predicates": [
+    {
+      "row": "Connect",
+      "axis": "Source",
+      "id": "C1-SRC",
+      "requirement": "Identifiable origin and authority"
+    },
+    {
+      "row": "Connect",
+      "axis": "System",
+      "id": "C1-SYS",
+      "requirement": "Preserved evidence and provenance"
+    },
+    {
+      "row": "Connect",
+      "axis": "Encounter",
+      "id": "C1-ENC",
+      "requirement": "Permitted access and use"
+    },
+    {
+      "row": "Contribute",
+      "axis": "Source",
+      "id": "C2-SRC",
+      "requirement": "Explicit research question and hypothesis where applicable"
+    },
+    {
+      "row": "Contribute",
+      "axis": "System",
+      "id": "C2-SYS",
+      "requirement": "Declared methodology and controls"
+    },
+    {
+      "row": "Contribute",
+      "axis": "Encounter",
+      "id": "C2-ENC",
+      "requirement": "Attributable experimental execution"
+    },
+    {
+      "row": "Create",
+      "axis": "Source",
+      "id": "C3-SRC",
+      "requirement": "Findings traceable to evidence"
+    },
+    {
+      "row": "Create",
+      "axis": "System",
+      "id": "C3-SYS",
+      "requirement": "Reproducibility and independent scrutiny"
+    },
+    {
+      "row": "Create",
+      "axis": "Encounter",
+      "id": "C3-ENC",
+      "requirement": "Authorized and appropriately qualified dissemination"
+    }
+  ],
+  "evaluation_rules": [
+    "Resolve each applicable predicate independently.",
+    "Preserve evidence and limitations for each determination.",
+    "Do not average away failed integrity predicates.",
+    "Do not infer authority from successful execution.",
+    "Record non-applicability separately with justification.",
+    "Do not claim empirical validity before testing."
+  ],
+  "outstanding": [
+    "Operational scoring rubric",
+    "Comparator selection",
+    "Inter-rater reliability",
+    "Construct validity",
+    "Independent empirical evaluation"
+  ]
+}
